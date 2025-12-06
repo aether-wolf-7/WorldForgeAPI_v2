@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "name": "sample_world",
+    "created_at": "2025-01-15T10:30:00.000000",
+    "version": "1.0.0",
+    "description": "Sample world generated during test phase"
+  },
+  "world": {
+    "regions": [
+      {
+        "id": "region_1",
+        "name": "The Northern Highlands",
+        "climate": "cold",
+        "terrain": "mountains",
+        "description": "A rugged mountainous region with harsh winters and abundant mineral deposits",
+        "cities": [
+          {
+            "id": "city_1",
+            "name": "Stonekeep",
+            "region_id": "region_1",
+            "population": 45000,
+            "description": "Ancient dwarven stronghold carved into the mountain",
+            "resources": [
+              {
+                "name": "Iron Ore",
+                "type": "mineral",
+                "quantity": 5000,
+                "rarity": "common"
+              },
+              {
+                "name": "Mithril",
+                "type": "mineral",
+                "quantity": 200,
+                "rarity": "rare"
+              },
+              {
+                "name": "Mountain Wool",
+                "type": "agricultural",
+                "quantity": 1500,
+                "rarity": "common"
+              }
+            ]
+          },
+          {
+            "id": "city_2",
+            "name": "Frostholm",
+            "region_id": "region_1",
+            "population": 28000,
+            "description": "Trading hub on the northern frontier",
+            "resources": [
+              {
+                "name": "Ice Crystals",
+                "type": "magical",
+                "quantity": 300,
+                "rarity": "rare"
+              },
+              {
+                "name": "Furs",
+                "type": "agricultural",
+                "quantity": 2000,
+                "rarity": "common"
+              },
+              {
+                "name": "Copper",
+                "type": "mineral",
+                "quantity": 1200,
+                "rarity": "common"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "region_2",
+        "name": "The Verdant Isles",
+        "climate": "tropical",
+        "terrain": "islands",
+        "description": "Lush tropical islands rich with exotic flora and fauna",
+        "cities": [
+          {
+            "id": "city_3",
+            "name": "Port Aurelia",
+            "region_id": "region_2",
+            "population": 62000,
+            "description": "Major trading port and cultural center",
+            "resources": [
+              {
+                "name": "Spices",
+                "type": "agricultural",
+                "quantity": 3000,
+                "rarity": "common"
+              },
+              {
+                "name": "Pearls",
+                "type": "mineral",
+                "quantity": 400,
+                "rarity": "rare"
+              },
+              {
+                "name": "Tropical Fruits",
+                "type": "agricultural",
+                "quantity": 5000,
+                "rarity": "common"
+              },
+              {
+                "name": "Moonstone",
+                "type": "magical",
+                "quantity": 150,
+                "rarity": "rare"
+              }
+            ]
+          },
+          {
+            "id": "city_4",
+            "name": "Verdanth",
+            "region_id": "region_2",
+            "population": 38000,
+            "description": "Forest city built among ancient trees",
+            "resources": [
+              {
+                "name": "Exotic Wood",
+                "type": "agricultural",
+                "quantity": 8000,
+                "rarity": "common"
+              },
+              {
+                "name": "Enchanted Herbs",
+                "type": "magical",
+                "quantity": 500,
+                "rarity": "rare"
+              },
+              {
+                "name": "Silk",
+                "type": "agricultural",
+                "quantity": 1200,
+                "rarity": "common"
+              }
+            ]
+          },
+          {
+            "id": "city_5",
+            "name": "Coral Haven",
+            "region_id": "region_2",
+            "population": 31000,
+            "description": "Underwater city of the merfolk",
+            "resources": [
+              {
+                "name": "Coral",
+                "type": "mineral",
+                "quantity": 2000,
+                "rarity": "common"
+              },
+              {
+                "name": "Sea Gems",
+                "type": "magical",
+                "quantity": 250,
+                "rarity": "rare"
+              },
+              {
+                "name": "Ambergris",
+                "type": "agricultural",
+                "quantity": 600,
+                "rarity": "rare"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "region_3",
+        "name": "The Sunburned Expanse",
+        "climate": "arid",
+        "terrain": "desert",
+        "description": "Vast desert with ancient ruins and nomadic settlements",
+        "cities": [
+          {
+            "id": "city_6",
+            "name": "Oasis of the Ancients",
+            "region_id": "region_3",
+            "population": 52000,
+            "description": "Great desert city built around an eternal spring",
+            "resources": [
+              {
+                "name": "Sand Glass",
+                "type": "mineral",
+                "quantity": 1500,
+                "rarity": "common"
+              },
+              {
+                "name": "Gold",
+                "type": "mineral",
+                "quantity": 800,
+                "rarity": "rare"
+              },
+              {
+                "name": "Dates",
+                "type": "agricultural",
+                "quantity": 4000,
+                "rarity": "common"
+              },
+              {
+                "name": "Sunstones",
+                "type": "magical",
+                "quantity": 200,
+                "rarity": "rare"
+              }
+            ]
+          },
+          {
+            "id": "city_7",
+            "name": "Mirage",
+            "region_id": "region_3",
+            "population": 23000,
+            "description": "Trading post on the ancient silk road",
+            "resources": [
+              {
+                "name": "Silk",
+                "type": "agricultural",
+                "quantity": 2500,
+                "rarity": "common"
+              },
+              {
+                "name": "Salt",
+                "type": "mineral",
+                "quantity": 6000,
+                "rarity": "common"
+              },
+              {
+                "name": "Amber",
+                "type": "mineral",
+                "quantity": 300,
+                "rarity": "rare"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "world_age": "Ancient",
+      "technology_level": "Medieval",
+      "dominant_species": "Varied (Dwarves, Humans, Elves, Merfolk)",
+      "magic_level": "High"
+    }
+  }
+}

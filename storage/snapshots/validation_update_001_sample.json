@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "request_id": "update_001",
+    "created_at": "2025-01-15T10:45:00.000000",
+    "version": "1.0.0"
+  },
+  "validation": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      "Population increase of 50% may strain existing infrastructure",
+      "Ensure adequate food and water supply for expanded population"
+    ],
+    "recommendations": [
+      "Build additional housing and public facilities",
+      "Increase agricultural production",
+      "Train more workers for expanded trade operations",
+      "Consider establishing new satellite settlements"
+    ]
+  }
+}

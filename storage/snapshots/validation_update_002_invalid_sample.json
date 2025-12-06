@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "request_id": "update_002",
+    "created_at": "2025-01-15T10:50:00.000000",
+    "version": "1.0.0"
+  },
+  "validation": {
+    "is_valid": false,
+    "errors": [
+      "Negative population value not allowed (attempted: -1000)",
+      "City does not exist in current world state"
+    ],
+    "warnings": [],
+    "recommendations": [
+      "Check target city ID for typos",
+      "Use positive population values or deletion endpoint for city removal",
+      "Verify city exists before attempting update"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "type": "disaster",
+    "created_at": "2025-01-15T10:35:00.000000",
+    "version": "1.0.0"
+  },
+  "event": {
+    "type": "earthquake",
+    "description": "A massive earthquake rocks the Northern Highlands, destabilizing mountain passes and causing tremors across the region",
+    "affected_regions": [
+      "region_1"
+    ],
+    "affected_cities": [
+      "city_1",
+      "city_2"
+    ],
+    "impact": "Mountain passes become treacherous, trade routes disrupted. Potential damage to mining infrastructure in Stonekeep. However, earthquake may uncover new mineral deposits.",
+    "recommendations": [
+      "Fortify city defenses and mining operations",
+      "Divert trade to alternative routes",
+      "Send aid to affected cities",
+      "Survey new geological formations for resources"
+    ]
+  }
+}

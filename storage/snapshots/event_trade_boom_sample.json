@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "type": "trade_boom",
+    "created_at": "2025-01-15T10:40:00.000000",
+    "version": "1.0.0"
+  },
+  "event": {
+    "type": "trade_boom",
+    "description": "A major trade route opens between the island cities and the desert kingdom, creating unprecedented economic opportunity",
+    "affected_regions": [
+      "region_2",
+      "region_3"
+    ],
+    "affected_cities": [
+      "city_3",
+      "city_4",
+      "city_6",
+      "city_7"
+    ],
+    "impact": "Economic prosperity in affected cities. Population influx to trading hubs. Increased resource demands and cultural exchange.",
+    "recommendations": [
+      "Invest in port infrastructure at Port Aurelia",
+      "Expand merchant guilds and trading companies",
+      "Increase production of exportable goods",
+      "Prepare for population growth and resource scarcity",
+      "Establish cultural ambassadors for peace and understanding"
+    ]
+  }
+}
